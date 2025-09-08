@@ -13,7 +13,7 @@ A lightweight, real-time collaborative pixel art board. Build pixel murals toget
 ## Quick Start
 
 ```bash
-git clone https://github.com/mariuccidiego/rplace-lite.git
+git clone https://github.com/mariuccidiego/PixelBoard.git
 cd rplace-lite
 docker-compose up
 ```
@@ -37,7 +37,7 @@ Open `http://localhost:3000` and start placing pixels!
 ## 📁 Project Structure
 
 ```
-rplace-lite/
+PixelBoard/
 ├── frontend/
 │   ├── index.html          # Main UI with canvas and controls
 │   ├── style.css           # Application styles
