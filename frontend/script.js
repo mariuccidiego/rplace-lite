@@ -3,7 +3,7 @@ const BACKEND_HTTP = 'http://localhost:4000';
 const BACKEND_WS = 'ws://localhost:4000';
 const CANVAS_SIZE = 100;
 
-// Color palette - 16 colors like original r/place
+// Color palette - default 16 colors
 const COLORS = [
     '#FFFFFF', '#E4E4E4', '#888888', '#222222',
     '#FFA7D1', '#E50000', '#E59500', '#A06A42',
@@ -12,7 +12,7 @@ const COLORS = [
 ];
 
 // App state
-class RPlaceApp {
+class PixelBoardApp {
     constructor() {
         this.scale = 1;
         this.offsetX = 0;
@@ -530,7 +530,7 @@ class RPlaceApp {
 
 // Initialize the app when the page loads
 document.addEventListener('DOMContentLoaded', () => {
-    window.rplaceApp = new RPlaceApp();
+    window.pixelBoardApp = new PixelBoardApp();
 });
 
 // Test backend connectivity

@@ -1,39 +1,37 @@
 services:
   backend:
     build: ./backend
-    container_name: rplace-backend
+    container_name: pixelboard-backend
     ports:
-    - "4000:4000" # host:container
+      - "4000:4000" # host:container
     environment:
-    - PORT=4000
-    - REDIS_HOST=redis
-    - REDIS_PORT=6379
+      - PORT=4000
+      - REDIS_HOST=redis
+      - REDIS_PORT=6379
     depends_on:
-    - redis
+      - redis
     volumes:
-    - ./backend:/app # live code in dev
-    - /app/node_modules # keep node_modules inside container
+      - ./backend:/app # live code in dev
+      - /app/node_modules # keep node_modules inside container
     command: npm run dev # use nodemon in dev
     restart: unless-stopped
 
-
   frontend:
     build: ./frontend
-    container_name: rplace-frontend
+    container_name: pixelboard-frontend
     ports:
-    - "3000:80"
+      - "3000:80"
     restart: unless-stopped
 
   redis:
     image: redis:7-alpine
-    container_name: rplace-redis
+    container_name: pixelboard-redis
     command: ["redis-server", "--appendonly", "yes"] # enable AOF persistence
     ports:
-    - "6379:6379"
+      - "6379:6379"
     volumes:
-    - redis_data:/data
+      - redis_data:/data
     restart: unless-stopped
-
 
 volumes:
   redis_data:

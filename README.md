@@ -1,19 +1,19 @@
-# r/place lite 🎨
+# PixelBoard 🎨
 
-A simple clone of Reddit's r/place collaborative pixel art canvas.
+A lightweight, real-time collaborative pixel art board. Build pixel murals together with friends or your community.
 
 ## Features
 
-- **Real-time pixel collaboration** with WebSocket
-- **Zoom and pan** canvas with mouse controls
-- **16-color palette** like the original r/place
+- **Real-time collaboration** over WebSocket
+- **Zoom and pan** with smooth mouse controls
+- **Configurable color palette** (16 colors by default)
 - **Live user counter**
-- **Docker ready** for easy deployment
+- **Docker-ready** for easy deployment
 
 ## Quick Start
 
 ```bash
-git clone https://github.com/yourusername/rplace-lite.git
+git clone https://github.com/mariuccidiego/rplace-lite.git
 cd rplace-lite
 docker-compose up
 ```
@@ -82,7 +82,7 @@ BACKEND_WS=ws://localhost:4000
 ### Canvas Settings
 ```javascript
 const CANVAS_SIZE = 100;  // 100x100 pixel grid
-const COLORS = [          // 16-color palette
+const COLORS = [          // Default 16-color palette
     '#FFFFFF', '#E4E4E4', '#888888', '#222222',
     // ... more colors
 ];

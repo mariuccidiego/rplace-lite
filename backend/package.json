@@ -1,14 +1,14 @@
 {
-    "name": "rplace-lite-backend",
+    "name": "pixelboard-backend",
     "version": "1.0.0",
-    "description": "Backend for r/place lite collaborative pixel canvas",
+    "description": "Backend for PixelBoard – a collaborative pixel art board",
     "main": "src/server.js",
     "type": "module",
     "scripts": {
         "start": "node src/server.js",
         "dev": "nodemon src/server.js"
     },
-    "keywords": ["rplace", "canvas", "websocket", "collaborative"],
+    "keywords": ["pixelboard", "pixel-art", "canvas", "websocket", "collaborative"],
     "author": "Your Name",
     "license": "MIT",
     "dependencies": {

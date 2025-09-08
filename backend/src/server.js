@@ -195,7 +195,7 @@ wss.on('connection', (ws) => {
     // Send welcome message with current user count
     ws.send(JSON.stringify({ 
         type: 'welcome', 
-        message: 'Connected to r/place lite',
+        message: 'Connected to PixelBoard',
         userCount: connectedUsers
     }));
     
@@ -284,7 +284,7 @@ function broadcastUserCount() {
     });
 }
 
-console.log('[server] r/place lite backend started');
+console.log('[server] PixelBoard backend started');
 console.log(`[server] HTTP API: http://localhost:${PORT}`);
 console.log(`[server] WebSocket: ws://localhost:${PORT}`);
 console.log(`[server] Canvas size: ${CANVAS_SIZE}x${CANVAS_SIZE}`);
